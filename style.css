@@ -1,0 +1,160 @@
+/* Reset dan Tampilan Dasar */
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+    margin: 0;
+    padding: 0; /* Hapus padding agar nav menempel */
+}
+
+/* --- STYLE NAVIGASI BARU --- */
+nav.main-nav {
+    background-color: #343a40;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+nav.main-nav a:hover {
+    background-color: #495057;
+}
+nav.main-nav a.active {
+    background-color: #007bff;
+}
+
+/* Judul */
+h1 {
+    color: #0056b3; /* Biru tua */
+    text-align: center;
+    margin-bottom: 30px;
+}
+h2 {
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Layout Utama (Flexbox) */
+.main-container {
+    display: flex;
+    flex-wrap: wrap; /* Agar responsif di layar kecil */
+    gap: 25px;
+    justify-content: center;
+    padding: 0 20px 20px 20px; /* Tambahkan padding di sini */
+}
+
+/* Kontainer "Kartu" */
+.container {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    flex: 1; /* Setiap kartu akan tumbuh mengisi ruang */
+    min-width: 400px; /* Lebar minimum sebelum "wrap" */
+    max-width: 600px;
+}
+
+/* Styling Form */
+form {
+    display: grid;
+    grid-template-columns: 100px 1fr; /* Label dan Input */
+    gap: 12px;
+    align-items: center;
+}
+label {
+    font-weight: 600;
+}
+input[type="text"],
+select,
+input[type="time"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white; 
+}
+input[type="text"]:focus,
+select:focus,
+input[type="time"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.25);
+}
+
+/* Styling Tombol */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+button:active {
+    transform: translateY(0);
+}
+/* Tombol Delete */
+#btn_delete {
+    background-color: #dc3545; /* Merah */
+}
+#btn_delete:hover {
+    background-color: #c82333;
+}
+/* Tombol Create di dalam form */
+#form_create button {
+    grid-column: 2 / 3; /* Mulai di kolom kedua */
+    justify-self: start; /* Rata kiri */
+}
+
+/* Teks Info Bantuan */
+.info-text {
+    font-size: 0.9em;
+    color: #555;
+    background-color: #f4f4f4;
+    border-left: 4px solid #007bff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+.info-text code {
+    background-color: #e0e0e0;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Area Hasil (Output) */
+pre {
+    background-color: #2b303b; /* Latar gelap */
+    color: #c0c5ce; /* Teks terang */
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 25px 0;
+}

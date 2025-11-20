@@ -1,0 +1,30 @@
+{
+    "10101": [
+        {
+            "mk": "Islamic Studies 2",
+            "nilai": "B+"
+        }
+    ],
+    "10201": [
+        {
+            "mk": "Integrasi Bisnis",
+            "nilai": "B"
+        },
+        {
+            "mk": "Islamic Studies 2",
+            "nilai": "B+"
+        }
+    ],
+    "10301": [
+        {
+            "mk": "Kalkulus",
+            "nilai": "A"
+        }
+    ],
+    "10401": [
+        {
+            "mk": "Pemrograman Web",
+            "nilai": "A"
+        }
+    ]
+}

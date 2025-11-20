@@ -1,0 +1,40 @@
+{
+    "Teknik Informatika": [
+        {
+            "hari": "Senin",
+            "jam": "08:00",
+            "mk": "Islamic Studies 2"
+        },
+        {
+            "hari": "Senin",
+            "jam": "10:00",
+            "mk": "Aljabar Linier dan Matriks"
+        }
+    ],
+    "Sistem Informasi": [
+        {
+            "hari": "Senin",
+            "jam": "08:00",
+            "mk": "Integrasi Bisnis"
+        },
+        {
+            "hari": "Senin",
+            "jam": "10:00",
+            "mk": "Islamic Studies 2"
+        }
+    ],
+    "Pendidikan Matematika": [
+        {
+            "hari": "Senin",
+            "jam": "08:00",
+            "mk": "Kalkulus"
+        }
+    ],
+    "Teknologi Informasi": [
+        {
+            "hari": "Senin",
+            "jam": "08:00",
+            "mk": "Pemrograman Web"
+        }
+    ]
+}
