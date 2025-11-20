@@ -73,7 +73,7 @@ Semua request dilakukan melalui satu endpoint:
 
 1.  Clone repository:
 
-        git clone https://github.com/faiztzy/siakad.git
+        git clone https://github.com/faiztzy/siakad_sederhana.git
 
 2.  Pindahkan folder ke webserver:
 
@@ -128,5 +128,4 @@ MIT License.
 
 ------------------------------------------------------------------------
 
-Jika ingin versi README dengan **badge GitHub**, **screenshot UI**, atau
-**dark mode style**, tinggal minta 😊
+
